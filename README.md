@@ -14,7 +14,7 @@ Ideal para ser o esqueleto inicial de qualquer projeto SaaS ou sistema Web que v
 Basta baixar ou clonar o arquivo `index.html` e abrir em qualquer navegador.
 
 ```bash
-git clone https://github.com/SEU_USUARIO/tailwind-admin-dashboard-template.git
+git clone https://github.com/mariovolochen/tailwind-admin-dashboard-template.git
 ```
 
 Copie os blocos HTML para o seu framework favorito (React, Vue, Laravel Blade) e adapte os dados!
